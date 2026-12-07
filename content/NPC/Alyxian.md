@@ -29,3 +29,7 @@ Nella [[Sessione 7]] si è scoperto che Alyxian è apparso in visione anche a [[
 L'amuleto è stato riconosciuto come [[Vestigia della Divergenza]]: l'Amuleto delle Tre Preghiere.
 
 Nella [[Sessione 8]], ripensando alla visione, il gruppo ha fatto dei tiri di conoscenza: dalla pelle leggermente più scura di Alyxian i personaggi intuiscono che potrebbe venire da [[Marquet]].
+
+Nella [[Sessione 10]], ricostruendo perché [[Ushru]] li ha mandati a Bazzoxan, i personaggi ipotizzano che il tempio del male in cui Alyxian ha pregato la Portatrice di Cambiamento sia lì e che c'entri la Rocca dei Traditori. [[Rochiu]] pensa che chi è in sintonia con l'oggetto giusto nel posto giusto possa avere delle visioni; [[Ron]] non ne ha mai avute e non crede che a Bazzoxan ci siano archivi, solo guardie.
+
+Nella [[Sessione 11]] [[Verin Thelyss]] ha indicato un piccolo tempio in rovina nel sud-ovest di [[Xhorhas/Bazzoxan|Bazzoxan]], di una divinità a lui ignota: il gruppo comincerà le ricerche da lì.

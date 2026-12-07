@@ -25,5 +25,11 @@ Un registro rapido degli eventi più importanti, giorno per giorno, secondo il [
 | Miresen, Brussendar 25°, 835 P.D. | A metà del percorso, Ruidus piena e rossa scatena un lampo di energia rossa: Ron e [[Rochiu]] sono maledetti per ventiquattr'ore. (Vedi [[Sessione 9]]) |
 | Grissen, Brussendar 26°, 835 P.D. | Imboscata dei banditi al ponte sopra il burrone: [[Vespera Winterjaeger\|Vextra]] si trasforma in forma licantropa davanti al gruppo. I banditi vengono spinti nel burrone o abbattuti; il capo e un altro bandito riescono a fuggire. Il gruppo tiene un cavallo e brucia i cadaveri. (Vedi [[Sessione 9]]) |
 | Whelsen – Conthsen, Brussendar 27°-28°, 835 P.D. | Il gruppo arriva all'incrocio fra la strada Smeraldo e il Sentiero Consacrato, davanti al [[Punto di sosta della Strada Smeraldo]], segnato dal simbolo di Melora. (Vedi [[Sessione 9]]) |
+| Conthsen, Brussendar 28° (sera), 835 P.D. | Sera al [[Punto di sosta della Strada Smeraldo]]: incontro con [[Tyvak e Moghra Wastewalker]]; [[Ron]] dice a una giovane Sentinella Aurora che li manda [[Ushru]]; [[Rochiu]] aiuta la famiglia di goblin sul dorso della Tartaruga Gigante. (Vedi [[Sessione 10]]) |
+| Folsen, Brussendar 29°, 835 P.D. | Nei Campi Spinati il gruppo affronta un Gloomstalker, nativo del Piano d'Ombra; Ron cura Rochiu con la Preghiera di Guarigione. (Vedi [[Sessione 10]]) |
+| Yulisen – Da'leysen, Brussendar 30°-31°, 835 P.D. | Due giorni di cammino senza eventi. (Vedi [[Sessione 10]]) |
+| Miresen, Sydenstar 1°, 835 P.D. | Una pattuglia di Sentinelle Aurora accompagna il gruppo fino al cancello di [[Xhorhas/Bazzoxan\|Bazzoxan]]; appena dentro, cinque creature di carne con occhi e bocche circondano i personaggi. Appuntamento alla caserma. (Vedi [[Sessione 10]]) |
+| Miresen, Sydenstar 1°, 835 P.D. | Il gruppo respinge le Fauci Gorgoglianti insieme a [[Verin Thelyss]], aiuta in infermeria e porta un coniglio di legno al Muro degli Indimenticati. (Vedi [[Sessione 11]]) |
+| Miresen, Sydenstar 1° (pomeriggio), 835 P.D. | In caserma Verin parla delle altre spedizioni, della Rocca dei Traditori e di un tempio in rovina. (Vedi [[Sessione 11]]) |
 
 *Questa pagina cresce sessione dopo sessione.*

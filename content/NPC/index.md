@@ -6,4 +6,4 @@ tags: [png]
 
 # NPC
 
-Questa pagina cresce durante la campagna: se un nome non compare qui, significa semplicemente che non l'avete ancora incontrato.
+Lista dei personaggi incontrati durante durante la campagna
